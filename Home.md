@@ -1,5 +1,6 @@
 MZ-80B on FPGA
 =============
+![](http://photozou.jp/photo/photo_only/2681006/210461310?size=1024#content)
 
 Altera(Terasic)製FPGA学習ボード・DE0(CycloneIII・EP3C16)で動作する、シャープのレトロPCであるMZ-80B/2000シリーズの実装です。
 
