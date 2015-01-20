@@ -51,7 +51,7 @@ Altera(Terasic)製FPGA学習ボード・DE0(CycloneIII・EP3C16)で動作する�
 * 0.2
     * ファーストリリース
     * テープイメージのサポート
-　   * SDRAMほかの改良、NiosII関連の整理
+    * SDRAMほかの改良、NiosII関連の整理
 * 0.1
     * 未公開バージョン
-　   * 基本的な動作の確認
+    * 基本的な動作の確認
